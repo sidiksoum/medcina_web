@@ -1,0 +1,160 @@
+@import 'tailwindcss';
+
+@theme {
+    /* Charte graphique Medcina */
+    --color-brand-navy: #0b3154;
+    --color-brand-gold: #f2b84b;
+    --color-brand-blue: #00c2a8;
+    --color-brand-teal: #00c2a8;
+    --color-brand-purple: #165a8a;
+    --color-brand-mist: #f4f7fa;
+    --color-brand-text: #253247;
+
+    --font-sans: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    --font-heading: 'Poppins', 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+    /* Bleu Médical (#0B3154) */
+    --color-blue-50: #f2f6fa;
+    --color-blue-100: #e1ebf3;
+    --color-blue-200: #c3d6e6;
+    --color-blue-300: #95b6d1;
+    --color-blue-400: #5a8bb5;
+    --color-blue-500: #1b5c91;
+    --color-blue-600: #0b3154;
+    --color-blue-700: #092845;
+    --color-blue-800: #072038;
+    --color-blue-900: #05182b;
+    --color-blue-950: #030e1a;
+
+    /* Sky aligned on Bleu Médical / Vert Santé */
+    --color-sky-50: #effbf9;
+    --color-sky-100: #d6f7f1;
+    --color-sky-200: #adeee3;
+    --color-sky-300: #70dfd0;
+    --color-sky-400: #2dd0ba;
+    --color-sky-500: #00c2a8;
+    --color-sky-600: #009c87;
+    --color-sky-700: #0b3154;
+    --color-sky-800: #072038;
+    --color-sky-900: #05182b;
+    --color-sky-950: #030e1a;
+
+    /* Vert Santé (#00C2A8) */
+    --color-green-50: #effbf9;
+    --color-green-100: #d6f7f1;
+    --color-green-200: #adeee3;
+    --color-green-300: #70dfd0;
+    --color-green-400: #2dd0ba;
+    --color-green-500: #00c2a8;
+    --color-green-600: #009c87;
+    --color-green-700: #007d6d;
+    --color-green-800: #006357;
+    --color-green-900: #004d44;
+    --color-green-950: #002b26;
+
+    --color-emerald-50: #effbf9;
+    --color-emerald-100: #d6f7f1;
+    --color-emerald-200: #adeee3;
+    --color-emerald-300: #70dfd0;
+    --color-emerald-400: #2dd0ba;
+    --color-emerald-500: #00c2a8;
+    --color-emerald-600: #009c87;
+    --color-emerald-700: #007d6d;
+    --color-emerald-800: #006357;
+    --color-emerald-900: #004d44;
+    --color-emerald-950: #002b26;
+
+    --color-teal-50: #effbf9;
+    --color-teal-100: #d6f7f1;
+    --color-teal-200: #adeee3;
+    --color-teal-300: #70dfd0;
+    --color-teal-400: #2dd0ba;
+    --color-teal-500: #00c2a8;
+    --color-teal-600: #009c87;
+    --color-teal-700: #007d6d;
+    --color-teal-800: #006357;
+    --color-teal-900: #004d44;
+    --color-teal-950: #002b26;
+
+    /* Or Excellence (#F2B84B) */
+    --color-amber-50: #fffaf0;
+    --color-amber-100: #fdf0d1;
+    --color-amber-200: #fbe0a0;
+    --color-amber-300: #f7cc70;
+    --color-amber-400: #f2b84b;
+    --color-amber-500: #e5a32a;
+    --color-amber-600: #c78516;
+    --color-amber-700: #9d6612;
+    --color-amber-800: #7d5014;
+    --color-amber-900: #664215;
+    --color-amber-950: #3a2308;
+
+    --color-purple-50: #f2f6fa;
+    --color-purple-100: #e1ebf3;
+    --color-purple-200: #c3d6e6;
+    --color-purple-300: #95b6d1;
+    --color-purple-400: #5a8bb5;
+    --color-purple-500: #1b5c91;
+    --color-purple-600: #0b3154;
+    --color-purple-700: #092845;
+    --color-purple-800: #072038;
+    --color-purple-900: #05182b;
+    --color-purple-950: #030e1a;
+
+    --color-violet-50: #f2f6fa;
+    --color-violet-100: #e1ebf3;
+    --color-violet-200: #c3d6e6;
+    --color-violet-300: #95b6d1;
+    --color-violet-400: #5a8bb5;
+    --color-violet-500: #1b5c91;
+    --color-violet-600: #0b3154;
+    --color-violet-700: #092845;
+    --color-violet-800: #072038;
+    --color-violet-900: #05182b;
+    --color-violet-950: #030e1a;
+
+    --color-indigo-50: #f2f6fa;
+    --color-indigo-100: #e1ebf3;
+    --color-indigo-200: #c3d6e6;
+    --color-indigo-300: #95b6d1;
+    --color-indigo-400: #5a8bb5;
+    --color-indigo-500: #1b5c91;
+    --color-indigo-600: #0b3154;
+    --color-indigo-700: #092845;
+    --color-indigo-800: #072038;
+    --color-indigo-900: #05182b;
+    --color-indigo-950: #030e1a;
+}
+
+:root {
+    color-scheme: light;
+    font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+    color: #253247;
+    background: #f4f7fa;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+    background: #f4f7fa;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #f4f7fa;
+    color: #253247;
+    font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6, button {
+    font-family: 'Poppins', 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+#root {
+    min-height: 100vh;
+}
